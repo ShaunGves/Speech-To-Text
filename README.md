@@ -5,7 +5,7 @@
 
 ## Plugin template structure
 
-A generated project contains the following content structure:
+A generated project contains the following content structure:-
 
 ```
 .
